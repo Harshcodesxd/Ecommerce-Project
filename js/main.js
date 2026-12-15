@@ -1,4 +1,4 @@
-const PRODUCTS_API = "https://dummyjson.com/products"; // ?limit=0
+const PRODUCTS_API = "https://dummyjson.com/products?limit=0"; // 
 const CATEGORY_API = "https://dummyjson.com/products/categories";
 
 const productContainer = document.querySelector("#products-container");
